@@ -1,6 +1,6 @@
 # MULTITHREADING
 Da questo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso.
-Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
+<p>Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
 
 # Thread 
 Un _THREAD_ è un sottoprogramma all'interno di un programma principale, che può essere eseguito contemporaneamente ad esso.
