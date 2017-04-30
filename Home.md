@@ -19,4 +19,4 @@ Per generare numeri casuali è necessario importare la classe Random e inserire 
 <p>int n = nMax-j;
 <p>int v = random.nextInt(n)+j;
 
-#Risultato Esercizio 
+# Risultato Esercizio 
