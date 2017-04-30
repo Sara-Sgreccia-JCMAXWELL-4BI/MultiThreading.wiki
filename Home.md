@@ -1,0 +1,18 @@
+# MULTITHREADING
+Da questo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso.
+Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
+
+# THREAD 
+Un _THREAD_ è un sottoprogramma all'interno di un programma principale, che può essere eseguito contemporaneamente ad esso.
+
+# OPERAZIONI THREAD
+Comandi eseguibili dal thread:
+  1. *.start() serve per avviare il thread;
+  2. *.join() serve per mettere in attesa il programma finché il thread non finisce la sua esecuzione;
+  3. *.interrupt() serve per interrompere  l'esecuzione di un thread;  
+  4.  TimeUnit.MILLISECONDS.sleep(tempo) serve per interrompere momentaneamente il thread per il tempo tra parentesi.
+
+# NUMERI RANDOM COMPRESI TRA DUE ESTREMI
+Per generare numeri casuali è necessario importare la classe Random. 
+L'istruzione è:
+Random r = new Random();
