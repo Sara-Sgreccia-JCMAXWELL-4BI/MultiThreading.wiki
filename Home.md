@@ -1,4 +1,4 @@
-#MULTITHREADING
+# MULTITHREADING
 Da questo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso.
 <p>Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
 
