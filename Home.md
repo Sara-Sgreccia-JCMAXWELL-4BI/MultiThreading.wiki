@@ -1,4 +1,4 @@
-MULTITHREADING
+#MULTITHREADING
 Da questo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso.
 <p>Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
 
@@ -20,4 +20,4 @@ Per generare numeri casuali è necessario importare la classe Random e inserire 
 <p>int v = random.nextInt(n)+j;
 
 # Risultato Esercizio 
-![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio.PNG?raw=true)# 
+![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio.PNG?raw=true)
