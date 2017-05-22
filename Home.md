@@ -1,9 +1,23 @@
 # MULTITHREADING
 Da questo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso.
 <p>Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
+<p> Continuando l'esercizio ho inserito la classe monitor dalla quale ho capito meglio il concetto di come gestirla e come interagiscono con i thread. Infine ho appreso l'utilizzo del metodo synchronized che vuol dire chiudere l'accesso a una risorsa se quest'ultima è già ceduta ad un altro thread.
+
+#Concetti appresi:
+<p>thread;
+<p>numeri random compresi tra due estremi;
+<p>monitor;
+<p>metodo synchronized.
 
 # Thread 
 Un _THREAD_ è un sottoprogramma all'interno di un programma principale, che può essere eseguito contemporaneamente ad esso.
+
+#Monitor 
+I MONITOR sono oggetti che controllano come interagiscono i thread e contengono le variabili condivise dai thread.
+
+#Metodo SYNCHRONIZED
+I metodi del monitor che danno accesso alle variabili condivise saranno dette critiche e saranno contraddistinte dalla parola-chiave SYNCHRONIZED.
+<p< La parola SYNCHRONIZED definisce il metodo come metodo fondamentale per il funzionamento del sistema operativo.
 
 # Operazioni thread
 Comandi eseguibili dal thread:
@@ -19,5 +33,6 @@ Per generare numeri casuali è necessario importare la classe Random e inserire 
 <p>int n = nMax-j;
 <p>int v = random.nextInt(n)+j;
 
-# Risultato Esercizio 
+# Risultato Esercizio1
 ![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio.PNG?raw=true)
+
