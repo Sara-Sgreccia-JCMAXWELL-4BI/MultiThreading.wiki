@@ -34,3 +34,13 @@ Per generare numeri casuali è necessario importare la classe Random e inserire 
 # Risultato Esercizio1
 ![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio.PNG?raw=true)
 
+# Risultato Esercizio2
+Usando il metodo synchronized ho ottenuto il seguente risultato:
+
+![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio%202.PNG)
+
+Togliendo il metodo synchronized ho ottenuto il seguente risultato:
+
+![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio%202%20senza%20metodo%20synchronized.PNG)
+
+Nei due risultati notiamo che usando il metodo synchronized si riesce a calcolare il punteggio, mentre togliendo il metodo synchronized si verificano conflitti e quindi il punteggio non viene calcolato correttamente.
