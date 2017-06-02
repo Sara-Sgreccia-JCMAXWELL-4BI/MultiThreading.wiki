@@ -1,11 +1,16 @@
 # MULTITHREADING
-Da questo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso. Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java. Continuando l'esercizio ho inserito la classe monitor dalla quale ho capito meglio il concetto di come gestirla e come interagiscono con i thread. Infine ho appreso l'utilizzo del metodo synchronized che vuol dire chiudere l'accesso a una risorsa se quest'ultima è già ceduta ad un altro thread.
+Da questo primo esercizio ho capito cos'è un _THREAD_ e come eseguire delle operazioni su di esso. Inoltre ho imparato a generare dei numeri random compresi tra due estremi in java.
+<p>Nel secondo esercizio ho inserito la classe monitor dalla quale ho capito meglio il concetto di come gestirla e come interagiscono con i thread. Infine ho appreso l'utilizzo del metodo synchronized che vuol dire chiudere l'accesso a una risorsa se quest'ultima è già ceduta ad un altro thread.
+<p>Infine nel terzo esercizio ho imparato cos'è la funzione wait(), cosa sono le funzioni notify() e notifyAll() e cos'è una variabile enum.
 
 # Concetti appresi:
 <p>-thread;
 <p>-numeri random compresi tra due estremi;
 <p>-monitor;
-<p>-metodo synchronized.
+<p>-metodo synchronized;
+<p>-funzione wait();
+<p>-funzioni notify() e notifyAll();
+<p>-variabile enum.
 
 # Thread 
 Un _THREAD_ è un sottoprogramma all'interno di un programma principale, che può essere eseguito contemporaneamente ad esso.
@@ -30,6 +35,18 @@ Per generare numeri casuali è necessario importare la classe Random e inserire 
 <p>int j = nMin;
 <p>int n = nMax-j;
 <p>int v = random.nextInt(n)+j;
+
+# Funzione wait()
+Il wait() mette il thread corrente in attesa che qualche altro thread chiami i metodi notify o notifyAll sullo stesso oggetto. Wait è un metodo bloccante, e come tutti i metodi bloccanti solleva l’eccezione InterruptedException se interrotto. Quando viene chiamato la funzione wait su un thread, la JVM sospende il metodo e lo aggiunge alla coda d’attesa di thread.
+
+# Funzioni notify() e notifyAll()
+La funzione notify() chiama quello che ha chiamato in wait per ultimo.
+<p>Mentre la funzione notifyAll() risveglia tutti i thread in attesa. 
+<p>Entrambi i metodi possono essere chiamati su un oggetto x solo se il thread corrente detiene il mutex di x; in caso contrario lanceranno un’eccezione a runtime.
+<p>La classe mutex serve per garantire la mutua esclusione.
+
+# Variabile enum
+Le variabili di tipo Enum o enumerative rispondono all'esigenza, nel linguaggio Java, di disporre di classi che possono assumere un insieme limitato di valori costanti. Questo tipo di variabile serve a rappresentare insiemi ristretti di valori.
 
 # Risultato Esercizio1
 ![](https://github.com/Sara-Sgreccia-JCMAXWELL-4BI/MultiThreading/blob/master/Risultato%20esercizio.PNG?raw=true)
